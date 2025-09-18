@@ -1,0 +1,282 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  line-height: 1.6;
+  background: #11658f;
+  color: #fbfbfb;
+}
+
+/* Hero */
+.hero {
+  position: relative;
+  background: url('images/fabula-ai.png') center/cover no-repeat;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  color: white;
+  overflow: hidden;
+}
+
+.hero::before {
+  content: "";
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 2000px;
+  height: 1000px;
+  border-radius: 50%; /* овал */
+  pointer-events: none; /* чтоб кнопкаларға кедергі жасамасын */
+
+  background: radial-gradient(
+    ellipse at center,
+    rgba(0, 0, 0, 1) 0%,   /* ортасы қою */
+    rgba(0, 0, 0, 0.5) 50%,  /* арасы */
+    rgba(0, 0, 0, 0) 100%    /* шеттері толық прозрачный */
+  );
+}
+
+
+
+.hero-content {
+  position: relative;
+  z-index: 1; /* текстті алға шығарамыз */
+
+
+
+}
+.hero-content h1 {
+  font-size: 3rem;
+  margin-bottom: 20px;
+}
+.hero-content p {
+  font-size: 1.5rem;
+  margin-bottom: 20px;
+}
+.btn {
+  background: #009688;
+  color: #fff;
+  padding: 12px 25px;
+  border-radius: 6px;
+  text-decoration: none;
+  transition: background 0.3s;
+}
+.btn:hover {
+  background: #00796b;
+}
+
+/* Sections */
+.section {
+  padding: 80px 10%;
+  text-align: center;
+}
+
+/* Әр бөлімнің жеке түсі */
+.solutions-section {
+  background: #f9f9f9;
+}
+.history-section {
+  background: #f0f0f0;
+}
+.advantages-section {
+  background: #e3f2f1;
+}
+
+/* Solutions */
+.solutions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 40px;
+  margin-top: 40px;
+  justify-content: flex-start;
+}
+.solution {
+  flex: 1 1 calc(25% - 40px);
+  max-width: 300px;
+  text-align: left;
+}
+.solution:last-child {
+  margin-left: auto;
+  margin-right: auto; /* Соңғы карточка (Музей) ортаға шығады */
+   margin-left: auto; 
+}
+
+
+/* Advantages */
+.advantages {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+  margin-top: 30px;
+}
+.advantage {
+  background: #009688;
+  color: #fff;
+  padding: 20px 30px;
+  border-radius: 8px;
+  font-size: 1.1rem;
+}
+
+/* Contact */
+#contact p {
+  font-size: 1.2rem;
+ margin: 10px 0;
+ background: #009688;
+  color: #fff;
+}
+
+/* Footer */
+.footer {
+  background: #111;
+  color: #bbb;
+  text-align: center;
+  padding: 20px;
+}
+html {
+  scroll-behavior: smooth;
+}
+.history-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 20px;
+  margin-top: 40px;
+}
+
+.history-btn {
+  background: #009688;
+  color: #fff;
+  border: none;
+  border-radius: 10px;
+  padding: 20px;
+  font-size: 1.1rem;
+  cursor: pointer;
+  transition: background 0.3s, transform 0.2s;
+  text-align: center;
+  font-weight: bold;
+}
+
+.history-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  justify-content: center; /* бәрін ортаға */
+}
+.history-btn {
+  flex: 0 1 280px; /* минималды өлшем */
+}
+/* Solutions section with background */
+#solutions {
+  position: relative;
+  background: url('images/bek-p.jpg') center/cover no-repeat;
+  padding: 80px 10%;
+  text-align: center;
+  color: white; /* жазуларды көрінетін қылу үшін */
+  overflow: hidden;
+}
+
+/* Overlay */
+#solutions::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.5); /* қараңғылау overlay */
+  z-index: 1;
+}
+
+/* Content үстінен шығу үшін */
+#solutions h2,
+#solutions .solutions {
+  position: relative;
+  z-index: 2;
+}
+.history-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 20px;
+  margin-top: 40px;
+}
+
+.history-btn {
+  background: #009688;
+  color: #fff;
+  border: none;
+  border-radius: 10px;
+  padding: 20px;
+  font-size: 1.1rem;
+  cursor: pointer;
+  transition: background 0.3s, transform 0.2s;
+  text-align: center;
+  font-weight: bold;
+}
+
+.history-btn:hover {
+  background: #00796b;
+  transform: translateY(-4px);
+}
+
+/* Тарихи кезеңдер бөлімі фоны бар */
+#history {
+  position: relative;
+  background: url('images/kezen-ai.jpg') center/cover no-repeat; /* фон суреті */
+  padding: 80px 10%;
+  text-align: center;
+  color: white; /* жазуларды ақ қылып көрінетін қыламыз */
+  overflow: hidden;
+}
+
+/* Чтобы текст не терялся на фоне — добавим затемнение */
+#history::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.4); /* қара түсті полупрозрачный слой */
+  z-index: 1;
+}
+
+/* Контент үстіне шығару */
+#history * {
+  position: relative;
+  z-index: 2;
+}
+/* Артықшылықтар бөлімі фоны бар */
+#advantages {
+  position: relative;
+  background: url('images/dvan-ai.jpg') center/cover no-repeat; /* фон суреті */
+  padding: 80px 10%;
+  text-align: center;
+  color: white; /* мәтін ақ түсті */
+  overflow: hidden;
+}
+
+/* Қараңғылау эффект қосамыз, чтобы текст четко көрінсін */
+#advantages::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.4); /* қара жартылай прозрачный слой */
+  z-index: 1;
+}
+
+/* Контент үстінде тұрады */
+#advantages * {
+  position: relative;
+  z-index: 2;
+}
